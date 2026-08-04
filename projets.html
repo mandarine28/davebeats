@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets — David Ducarme</title>
+  <meta name="description" content="Projets de communication, webmarketing et UI design de David Ducarme.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sen:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">Dave<span>.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" class="nav__link">Accueil</a></li>
+        <li><a href="bio.html" class="nav__link">Bio</a></li>
+        <li><a href="projets.html" class="nav__link is-active">Projets</a></li>
+        <li><a href="contact.html" class="nav__link nav__cta">Contact</a></li>
+      </ul>
+      <div class="nav__controls">
+        <a href="assets/cv-david-ducarme.pdf" class="btn btn--sm btn--outline nav__cv-btn" download>Télécharger CV</a>
+        <button class="nav__theme" id="themeToggle" aria-label="Changer le thème">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-sun" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-moon" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Page Header ────────────────────────────────────────── -->
+  <header class="page-header">
+    <div class="container">
+      <span class="page-header__eyebrow">Portfolio</span>
+      <h1 class="page-header__title" data-reveal>Projets</h1>
+      <p class="page-header__sub" data-reveal data-reveal-delay="1">Communication digitale, UI design, stratégie marketing — du terrain à la maquette.</p>
+    </div>
+  </header>
+
+  <!-- ── Grille des projets ─────────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container">
+
+      <!-- Filter -->
+      <div class="filter-bar" data-reveal>
+        <button class="filter-btn is-active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="pro">Professionnel</button>
+        <button class="filter-btn" data-filter="school">Scolaire</button>
+        <button class="filter-btn" data-filter="perso">Personnel</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Hélie Solution -->
+        <article class="project-card" data-reveal data-category="pro">
+          <a href="projets/helie-solution.html">
+            <div class="placeholder-img"><img src="assets/images/cover-helie.jpg" alt="Cover"></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--pro">Pro</span>
+                <span class="project-card__year">Mars – Juin 2025</span>
+              </div>
+              <h3 class="project-card__title">Hélie Solution</h3>
+              <p class="project-card__desc">Assistant de communication — stratégie digitale, création de contenu, SEO &amp; refonte web</p>
+              <span class="project-card__link">Voir le projet →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- SparkleCom -->
+        <article class="project-card" data-reveal data-reveal-delay="1" data-category="pro">
+          <a href="projets/sparklecom.html">
+            <div class="placeholder-img"><img src="assets/images/cover-helie.jpg" alt="Cover"></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--pro">Pro</span>
+                <span class="project-card__year">Nov – Déc 2024</span>
+              </div>
+              <h3 class="project-card__title">SparkleCom</h3>
+              <p class="project-card__desc">Assistant de communication — création visuelle, rédaction d'annonces &amp; social media</p>
+              <span class="project-card__link">Voir le projet →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- MyDigitalProject -->
+        <article class="project-card" data-reveal data-reveal-delay="2" data-category="school">
+          <a href="projets/mydigitalproject.html">
+            <div class="placeholder-img"><img src="assets/images/cover-helie.jpg" alt="Cover"></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--school">Scolaire</span>
+                <span class="project-card__year">2024 – 2025</span>
+              </div>
+              <h3 class="project-card__title">MDP — Bridge Plus</h3>
+              <p class="project-card__desc">Chargé de communication — stratégie digitale pour un club de bridge</p>
+              <span class="project-card__link">Voir le projet →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- MoveX -->
+        <article class="project-card" data-reveal data-category="school">
+          <a href="projets/movex.html">
+            <div class="placeholder-img"><img src="assets/images/cover-helie.jpg" alt="Cover"></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--school">Scolaire</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">MoveX</h3>
+              <p class="project-card__desc">Maquette d'application mobile running — UI Design sur Figma</p>
+              <span class="project-card__link">Voir le projet →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Ecuatrip -->
+        <article class="project-card" data-reveal data-reveal-delay="1" data-category="school">
+          <a href="projets/ecuatrip.html">
+            <div class="placeholder-img"><img src="assets/images/cover-helie.jpg" alt="Cover"></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--school">Scolaire</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">Ecuatrip</h3>
+              <p class="project-card__desc">Maquette site vitrine tourisme — UI Design sur Figma &amp; déploiement WordPress</p>
+              <span class="project-card__link">Voir le projet →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Vintage Eleven -->
+        <article class="project-card" data-reveal data-reveal-delay="2" data-category="school">
+          <a href="projets/vintage-eleven.html">
+            <div class="placeholder-img"><img src="assets/images/cover-helie.jpg" alt="Cover"></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--school">Scolaire</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">Vintage Eleven</h3>
+              <p class="project-card__desc">Maquette site e-commerce football vintage — identité visuelle &amp; UI Design sur Figma</p>
+              <span class="project-card__link">Voir le projet →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Diverses créations -->
+        <article class="project-card" data-reveal data-category="perso">
+          <a href="projets/diverses-creations.html">
+            <div class="placeholder-img"><img src="assets/images/cover-helie.jpg" alt="Cover"></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag tag--perso">Perso</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">Diverses Créations</h3>
+              <p class="project-card__desc">Créations graphiques personnelles — Adobe Photoshop &amp; Illustrator</p>
+              <span class="project-card__link">Voir le projet →</span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2025 David Ducarme. Tous droits réservés.</p>
+      <nav class="footer__links">
+        <a href="mentions-legales.html" class="footer__link">Mentions légales</a>
+        <a href="confidentialite.html" class="footer__link">Confidentialité</a>
+        <a href="https://www.linkedin.com/in/david-ducarme" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

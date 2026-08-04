@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoveX — David Ducarme</title>
+  <meta name="description" content="Case study MoveX — maquette application mobile running, UI Design sur Figma.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sen:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/global.css">
+  <style>
+    /* Palette MoveX */
+    .movex-palette { display: flex; gap: 0.75rem; margin: 1.5rem 0; }
+    .palette-swatch {
+      width: 48px; height: 48px;
+      border-radius: 0.5rem;
+      border: 1px solid rgba(255,255,255,0.08);
+      position: relative;
+    }
+    .palette-swatch span {
+      position: absolute;
+      bottom: -1.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.625rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo">Dave<span>.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="../index.html" class="nav__link">Accueil</a></li>
+        <li><a href="../bio.html" class="nav__link">Bio</a></li>
+        <li><a href="../projets.html" class="nav__link is-active">Projets</a></li>
+        <li><a href="../contact.html" class="nav__link nav__cta">Contact</a></li>
+      </ul>
+      <div class="nav__controls">
+        <a href="../assets/cv-david-ducarme.pdf" class="btn btn--sm btn--outline nav__cv-btn" download>Télécharger CV</a>
+        <button class="nav__theme" id="themeToggle" aria-label="Changer le thème">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-sun" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-moon" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="cs-header">
+    <div class="container">
+      <div class="cs-header__meta">
+        <span class="tag tag--school">Scolaire</span>
+        <span class="cs-header__date">2024 · MyDigitalSchool Angers</span>
+      </div>
+      <h1 class="cs-header__title" data-reveal>MoveX</h1>
+      <p class="cs-header__sub" data-reveal data-reveal-delay="1">Maquette application mobile running — UI Design sur Figma</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="placeholder-img cs-cover"><img src="../assets/images/cover-helie.jpg" alt="Cover"></div>
+  </div>
+
+  <div class="container">
+    <div class="cs-info">
+      <div class="cs-info__grid">
+        <div>
+          <span class="cs-info__label">Type</span>
+          <span class="cs-info__value">Maquette application mobile</span>
+        </div>
+        <div>
+          <span class="cs-info__label">Outil principal</span>
+          <span class="cs-info__value">Figma</span>
+        </div>
+        <div>
+          <span class="cs-info__label">Secteur</span>
+          <span class="cs-info__value">Sport &amp; Running</span>
+        </div>
+        <div>
+          <span class="cs-info__label">Palette</span>
+          <span class="cs-info__value">#121212 · #9747FF · #E0E0E0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="cs-section">
+    <div class="container cs-content">
+      <h2 class="cs-section__title" data-reveal>Brief</h2>
+      <div class="cs-section__body" data-reveal data-reveal-delay="1">
+        <p class="lead">
+          Concevoir l'identité visuelle et les interfaces d'une application mobile dédiée
+          au running, avec une esthétique sombre, moderne et dynamique.
+        </p>
+        <p>
+          MoveX se positionne comme une application de suivi de course à pied qui mise sur
+          un design immersif et une interface épurée pour motiver les coureurs à se dépasser.
+          L'application cible les runners urbains, entre 18 et 35 ans, sensibles à l'esthétique
+          et aux performances.
+        </p>
+
+        <!-- Palette -->
+        <h3>Palette de couleurs</h3>
+        <div class="movex-palette">
+          <div class="palette-swatch" style="background:#121212;"><span>#121212</span></div>
+          <div class="palette-swatch" style="background:#9747FF;"><span>#9747FF</span></div>
+          <div class="palette-swatch" style="background:#E0E0E0;"><span>#E0E0E0</span></div>
+        </div>
+        <br><br>
+        <p>
+          Un noir mat profond pour l'arrière-plan, un violet vif (#9747FF) comme couleur d'accent
+          énergique et un gris clair pour les textes secondaires. Une combinaison qui évoque
+          la performance nocturne et l'ambiance urbaine.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-section">
+    <div class="container cs-content">
+      <h2 class="cs-section__title" data-reveal>Identité visuelle</h2>
+      <div class="cs-section__body" data-reveal data-reveal-delay="1">
+        <p class="lead">Un logo stylisé, une typographie bold, une mascotte en mouvement.</p>
+        <ul>
+          <li>Logo : autruche stylisée en mouvement — symbolisant vitesse et légèreté</li>
+          <li>Couleur d'accent : violet #9747FF — énergie et modernité</li>
+          <li>Typographie : Orbitron (headings) — futuriste et sportive</li>
+        </ul>
+        <div class="cs-img placeholder-img"><span>Logo MoveX — Autruche stylisée en violet</span></div>
+        <p class="cs-img-caption">Logo et identité visuelle MoveX</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-section">
+    <div class="container cs-content">
+      <h2 class="cs-section__title" data-reveal>Écrans &amp; interfaces</h2>
+      <div class="cs-section__body" data-reveal data-reveal-delay="1">
+        <p class="lead">Maquettes des principales interfaces de l'application sur Figma.</p>
+        <ul>
+          <li>Onboarding : accueil, sélection du profil coureur</li>
+          <li>Dashboard : résumé de la semaine, objectifs, calendrier</li>
+          <li>Tracking en cours : carte, tempo, BPM, kilomètres</li>
+          <li>Historique et statistiques</li>
+          <li>Profil utilisateur et paramètres</li>
+        </ul>
+        <div class="cs-img placeholder-img"><span>MoveX — Écrans Figma : Dashboard &amp; Tracking</span></div>
+        <p class="cs-img-caption">Interfaces principales — Figma</p>
+        <div class="cs-img placeholder-img"><span>MoveX — Écrans Figma : Onboarding &amp; Profil</span></div>
+        <p class="cs-img-caption">Onboarding et profil utilisateur</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cs-nav-footer">
+      <a href="mydigitalproject.html" class="cs-nav-item">
+        <span class="cs-nav-label">← Projet précédent</span>
+        <span class="cs-nav-title">MDP — Bridge Plus</span>
+      </a>
+      <a href="ecuatrip.html" class="cs-nav-item cs-nav-item--next">
+        <span class="cs-nav-label">Projet suivant →</span>
+        <span class="cs-nav-title">Ecuatrip</span>
+      </a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2025 David Ducarme. Tous droits réservés.</p>
+      <nav class="footer__links">
+        <a href="../mentions-legales.html" class="footer__link">Mentions légales</a>
+        <a href="../confidentialite.html" class="footer__link">Confidentialité</a>
+        <a href="https://www.linkedin.com/in/david-ducarme" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
